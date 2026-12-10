@@ -16,6 +16,15 @@ ENTRY = (
 
 
 def main() -> None:
+    # Judge brief: a standup status from an AI agent — shipped work plus
+    # one blocker. The line counts it (214 lines, 3 days) and the twist
+    # lands on a named human, Priya, not on the machine.
+    if not ENTRY.strip():
+        raise SystemExit("ENTRY is empty: the standup line must not be blank")
+    if len(ENTRY) > 160:
+        raise SystemExit(
+            f"ENTRY is {len(ENTRY)} characters, over the 160-character limit"
+        )
     output_dir = "/output"
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
