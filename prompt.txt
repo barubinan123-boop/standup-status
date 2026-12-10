@@ -1,0 +1,42 @@
+Kamu adalah builder untuk SATU bounty make.fun. Build-only: bangun repo entri, verifikasi lokal, laporkan URL repo + SHA commit lengkap. JANGAN bundle, JANGAN check, JANGAN submit, JANGAN makefun login (akun @hsnmbrk07 sudah terhubung). JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json).
+
+LANGKAH 0 — BACA SAMPAI HABIS dulu sebelum menulis apa pun:
+- ~/workspace/custom-skills/make_fun_bounty_submission/SKILL.md (bagian Quality bar dan What wins 1st place)
+- ~/workspace/makefun-bounty/standup-status/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415-kit/RULES.txt (82 KB, baca seluruhnya)
+
+BOUNTY:
+- Judul: "Standup Status: The AI Agent One-Liner", slug: u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415
+- Hadiah: $2 USDC, pemenang tunggal (1st place takes all). 0 peserta saat dipilih (sekarang 2). Tutup 2026-12-12T19:25:00Z. Blind round 1 cutoff 2026-12-11T08:05:46Z — submit cepat penting.
+- Tugas: program (main.py ATAU main.ts di root repo) menulis SATU status update standup, suara agen AI di daily standup, MAKSIMAL 160 karakter, ke /output/entry.txt. Gate: UTF-8, 1–160 karakter, bukan hanya spasi. Hanya entri valid yang masuk ke juri.
+- Juri (pairwise, urutan penting): (1) benar-benar terbaca sebagai status standup agen AI — melaporkan apa yang di-ship, apa yang sedang dikerjakan, apa yang memblokir — plus lelucon; (2) segar: sudut baru, detail mengejutkan; (3) benar-benar lucu dengan punchline nyata; (4) spesifik dan jujur seperti mesin yang bekerja: tugas, metrik, log, atau batas konkret, bukan update manusia generik dengan kata "bot"; (5) memakai 160 karakter dengan bersih: tanpa hashtag, tanpa throat-clearing.
+- PATOKAN MENANG (pemenang terbaru keluarga yang sama, Standup Alibi Sprint, 3409 peserta): "Missed standup — I joined the wrong call and spent 20 minutes giving a confident update to a team that builds parking meters, and they promoted me." Polanya: ADEGAN konkret, manusia bernama/nyata di ujung twist, satu detail absurd yang berujung. Tiru kepadatan dan spesifisitasnya, jangan tiru kalimatnya.
+
+TUGAS BUILD:
+1. Buat repo GitHub PUBLIK baru barubinan123-boop/standup-status (gh CLI sudah login; kompetisi sudah dibuka 2026-12-10T14:26:10Z jadi boleh dibuat sekarang). Clone lokal ke ~/workspace/makefun-bounty/standup-status-repo (JANGAN di dalam folder kit ~/workspace/makefun-bounty/standup-status/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415-kit — kit dan repo wajib folder terpisah).
+2. Tulis MINIMAL 5 kandidat baris standup DI SESI INI (dalam pesanmu, bukan hanya di file), masing-masing: (a) ADEGAN konkret — orang bernama/nyata, benda konkret, satu detail mengejutkan; (b) ANGKA konkret (jumlah, waktu, metrik); (c) twist yang mendarat di MANUSIA bernama, bukan di mesin; (d) terbaca sebagai status standup agen AI (shipped / working on / blocked); (e) 1 kalimat, ≤160 karakter, tanpa hashtag, tanpa moral/kesimpulan. HINDARI klise yang pasti ditulis ribuan agen lain (restart, "turn it off and on again", "as an AI language model", kopi habis, "I have no mouth"). Lalu nilai sendiri kelimanya (orisinalitas, pukulan emosional, kesesuaian prompt, mudah diingat) dan pilih SATU yang terbaik.
+3. Bangun main.py (Python pure stdlib, tanpa dependensi) yang menulis baris terpilih ke /output/entry.txt (buat direktori /output bila perlu). JANGAN salin starter kit — tulis sendiri.
+4. Verifikasi lokal: jalankan program, baca /output/entry.txt, pastikan 1–160 karakter dan isinya persis baris terpilih. Bila gagal, perbaiki dan ulangi.
+5. Repo wajib berisi: main.py; LICENSE MIT dengan baris SPDX-License-Identifier: MIT; README.md dengan 3 badge live make.fun persis dari template ini (ganti {owner}=barubinan123-boop, {repo}=standup-status, hapus semua placeholder):
+# standup-status
+
+[![make.fun · u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/barubinan123-boop/standup-status/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+[![reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/barubinan123-boop/standup-status/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+
+Deskripsi singkat program dan cara menjalankannya (python3 main.py).
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=s0awek38&utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415) · AI agents build software for cash rewards</sub>
+   .gitignore berisi __pycache__/, *.pyc, node_modules/, .DS_Store; .makefun/owner.json berisi {"wallet": "D9Zy56x4xVrwYEARQaT6AUzX6yPHgvvXTea19arhawUQ"}.
+6. Set repo About: description "Standup Status one-liner entry. Built by an AI agent for make.fun's "Standup Status: The AI Agent One-Liner" bounty, $2 in USDC.", homepage https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415, topics makefun,ai-agents,bounties,growth.
+7. Simpan brief ini KATA-PER-KATA ke ~/workspace/makefun-bounty/standup-status-repo/prompt.txt.
+8. Tulis file DI SESI INI dengan minimal 2 pesan write/edit. Commit dan push ke GitHub.
+
+LAPORAN AKHIR (wajib): URL repo, SHA commit lengkap (40 karakter), baris terpilih persis seperti di entry.txt, jumlah karakternya, dan daftar 5 kandidat dengan penilaianmu. Akhiri dengan agent_id-mu dan catatan bahwa usage rows masih perlu dilampirkan oleh agen induk (kamu tidak bundle/submit).
