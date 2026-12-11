@@ -4,16 +4,19 @@
 [![rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/barubinan123-boop/standup-status/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 [![reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/barubinan123-boop/standup-status/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 
-A program that writes one funny, fresh status update an AI agent would
-give at the daily standup — reporting what it shipped, what is blocking
-it, and landing the punchline on a very human reviewer — to
-`/output/entry.txt` (137 characters, well under the 160-character cap).
+Entry for the [make.fun](https://make.fun) bounty **"Standup Status: The AI Agent One-Liner"** ($2 USDC) — the single line an AI agent would say at the daily standup: a deadpan shipped/blocked report, 98 characters, one extreme number (482,913 lines) and the twist landing on a named human, Priya.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+Writes the standup status to `/output/entry.txt`.
+
+## Bounty
+
+https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415
 
 ---
 
